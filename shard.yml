@@ -1,0 +1,10 @@
+name: ara5904
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Soil & Land Curator — Collection of soil conservation practices (ARA 5904, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5904:
+    main: src/main.cr
